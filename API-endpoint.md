@@ -9,3 +9,17 @@ Here are the following steps to document a new API endpoint:
   external_redirect: /api/
   ---
   ```
+4. Create an `ENDPOINT.md` file that describes your endpoint:
+```
+---
+title: TITLE OF YOUR ENDPOINT
+type: apicontent
+order: XX
+---
+
+## TITLE OF YOUR ENDPOINT
+
+This is my endpoint description
+```
+
+Note: The `order` parameter defines where your endpoint entry is displayed in the API navigation bar 
