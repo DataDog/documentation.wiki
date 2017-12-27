@@ -3,11 +3,11 @@ To edit layout and text displayed on the left main navigation you need to edit t
 To create a new entry add the following block:
 
 ```
-- identifier: customnav_agentnav_basic_usage
-  name: "Basic Agent Usage"
-  url: "/agent/"
+- identifier: customnav_mysectionnav_my_file_name
+  name: "My file name"
+  url: "/path/to/my/file"
   weight: 10
-  parent: menu_references_agent
+  parent: customnav_myparentsectionnav_my_parent_file_name
 ```
 
 * `identifier`: A unique ID assigned to your navigation entry
