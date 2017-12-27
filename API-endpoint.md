@@ -44,3 +44,28 @@ This is my endpoint description
 
 Note: Increment your order parameter to control the position of your endpoint in your API sub-navigation menu.
 
+6. Create your code blocks file in the `code_snippets` folder. There are two types of files:
+  - Request code blocks:`api-ENDPOINT.py`, `api-ENDPOINT.rb`, and `api-ENDPOINT.sh`
+  - Result code blocks: `result.api-ENDPOINT.py`, `result.api-ENDPOINT.rb`, and `result.api-ENDPOINT.sh`
+You need to have a code blocs for all languages currently supported, aka : Python, Ruby, and Curl
+
+7. Call your ENDPOINT code blocs: create a `ENDPOINT_code.md` file in your api sub-folder with the following content:
+```
+---
+title: MY API ENDPOINT
+type: apicode
+order: XX.1
+---
+
+##### Signature
+`GET api/v1/my/api/endpoint`
+##### Example Request
+{{< code-snippets basename="api-ENDPOINT" >}}
+##### Example Response
+{{< code-snippets basename="result.api-ENDPOINT" >}}
+```
+
+Note: the order parameter must have the same value as the one in your `ENDPOINT.md` file
+
+
+[Find a complete example of this with the Search API](https://github.com/DataDog/documentation/tree/master/content/api/search)
