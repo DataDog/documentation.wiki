@@ -2,7 +2,7 @@ Welcome to the Datadog documentation wiki!
 
 Overview:
 
-* [Documentation page available parameters](https://github.com/DataDog/documentation/wiki/Documentation-page-parameters)
+* [Documentation page parameters](https://github.com/DataDog/documentation/wiki/Documentation-page-parameters)
 * [Github personal token](https://github.com/DataDog/documentation/wiki/Github-personal-token)
 
 Learn how to: 
