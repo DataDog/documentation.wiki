@@ -3,7 +3,7 @@ Welcome to the Datadog documentation wiki!
 Overview:
 
 * [Documentation page available parameters]()
-* [Github personal token]()
+* [Github personal token](https://github.com/DataDog/documentation/wiki/Github-personal-token)
 
 Learn how to: 
 
