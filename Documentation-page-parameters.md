@@ -1,7 +1,7 @@
 List of available parameters for documentation pages:
 
 * `title` - [*Required*]: Title of your documentation page
-* `kind` - [*Required*]: Type of your documentation page, can be **documentation**, **faq** or **apicontent**
+* `kind` - [*Required*]: Type of your documentation page, can be **documentation**, **faq**, **apicontent** or **apicode**
 * `description` - [*Required*]: One line description for your current page
 * `aliases` - [*Optional*]: List of link used as aliases for your documentation page
 * `external_redirect` - [*Optional*]: A link to redirect to when accessing this documentation page
