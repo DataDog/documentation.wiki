@@ -1,0 +1,1 @@
+[Don't forget to read our contributing guidelines!](https://github.com/DataDog/documentation/blob/master/CONTRIBUTING.md)
