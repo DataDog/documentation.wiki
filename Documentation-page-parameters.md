@@ -1,0 +1,9 @@
+List of available parameters for documentation pages:
+
+* `title` - [*Mandatory*]: Title of your documentation page
+* `kind` - [*Mandatory*]: Type of your documentation page, can be **documentation** or **faq**
+* `description` - [*Mandatory*]: One line description for your current page
+* `aliases` - [*Optional*]: List of link used as aliases for your documentation page
+* `beta` - [*Optional* - default:**false**]: Boolean, if set to **true** the current page isn't indexed by bots or reference by the documentation search
+* `private` - [*Optional* - default:**false**]: Boolean, if set to **true** the current page isn't indexed by bots
+* `further_reading` - [*Optional*]: [Create a further reading section with the proper partial](https://github.com/DataDog/documentation/wiki/Further-Reading-section)
