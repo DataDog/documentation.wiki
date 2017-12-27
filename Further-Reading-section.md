@@ -17,7 +17,5 @@ Then call the layout at the end of your page with the following partial:
 {{< partial name="whats-next/whats-next.html" >}}
 ```
 
-The final render is:
-
-![Further Reading](https://cl.ly/0z0k2y2y2m1o)
+The final render is: https://cl.ly/0z0k2y2y2m1o
 
