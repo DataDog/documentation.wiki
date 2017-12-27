@@ -18,5 +18,6 @@ Then call the layout at the end of your page with the following partial:
 ```
 
 The final render is:
+
 ![Further Reading](https://cl.ly/0z0k2y2y2m1o)
 
