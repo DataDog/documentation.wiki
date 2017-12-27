@@ -11,5 +11,5 @@ Learn how to:
 * [Create a "Further Reading" section](https://github.com/DataDog/documentation/wiki/Further-Reading-section)
 * [Create an enhanced link list](https://github.com/DataDog/documentation/wiki/Enhanced-link-list)
 * [Edit the main navigation](https://github.com/DataDog/documentation/wiki/Main-navigation)
-* Document an API endpoint
+* [Document an API endpoint](https://github.com/DataDog/documentation/wiki/API-endpoint)
 
