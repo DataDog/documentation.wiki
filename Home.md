@@ -1,9 +1,15 @@
 Welcome to the Datadog documentation wiki!
 
+Overview:
+
+* [Documentation page available parameters]()
+* [Github personal token]()
+
 Learn how to: 
 
 * [Import an image on a doc page](https://github.com/DataDog/documentation/wiki/Import-an-Image)
 * [Create a "Further Reading" section](https://github.com/DataDog/documentation/wiki/Further-Reading-section)
 * [Create an enhanced link list](https://github.com/DataDog/documentation/wiki/Enhanced-link-list)
+* [Edit the main navigation](https://github.com/DataDog/documentation/wiki/Main-navigation)
 * Document an API endpoint
-* Edit the main navigation 
+
