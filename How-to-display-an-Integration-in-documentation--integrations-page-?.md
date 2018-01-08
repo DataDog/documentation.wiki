@@ -8,8 +8,8 @@ Most of the Datadog integrations are automatically pulled from:
 
 For each integration, we use the following files to generate the documentation page:
 
-* Readme.md
-* metadata.csv
+* `Readme.md`
+* `metadata.csv`
 
 The `Readme.md` is used to generate the main content, `metadata.csv` is used to generate the metrics table in the **Data Collected** section.
 
@@ -27,3 +27,8 @@ To display the metric table in the `### Metrics` sub-section you need to have th
 
 `See metadata.csv for a list of metrics provided by this check.`
 
+On build, this sentence is removed and replaced by the following partial groups:
+
+```{{< get-metrics-from-git "INTEGRATION_NAME" >}}```
+
+That allows metrics inlining.
