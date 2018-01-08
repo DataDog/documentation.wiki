@@ -10,8 +10,9 @@ For each integration, we use the following files to generate the documentation p
 
 * `Readme.md`
 * `metadata.csv`
+* `manifest.json`
 
-The `Readme.md` is used to generate the main content, `metadata.csv` is used to generate the metrics table in the **Data Collected** section.
+The `Readme.md` is used to generate the main content, `metadata.csv` is used to generate the metrics table in the **Data Collected** section and `manifest.json` is used as supporting page data to determine page visibility and crawler type.
 
 ## Display an integration in /integrations
 
@@ -20,6 +21,8 @@ In order to display an integration in `/integrations` you need to :
 1. Push your integrations in one of the source repositories: integrations-core or integrations-extras [by following the new integrations creation rules](https://docs.datadoghq.com/developers/integrations/integration_sdk/).
 
 2. Add you integrations logo in `documentation` repository in the `/src/images/integrations_logos`
+
+**NOTE** If you want to see the integrations from integrations-core/extras on your local development environment, you will need to make sure you have a `Makefile.config` setup and that `FETCH_INTEGRATIONS` is set to true and that you have a `GITHUB_TOKEN` populated.
  
 ## Inline metrics table
 
