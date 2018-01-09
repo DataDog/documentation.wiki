@@ -9,6 +9,7 @@ Learn how to:
 
 * [Document an API endpoint](https://github.com/DataDog/documentation/wiki/API-endpoint)
 * [Edit the main navigation](https://github.com/DataDog/documentation/wiki/Main-navigation)
+* [How to display an Integration in documentation integrations page?](https://github.com/DataDog/documentation/wiki/How-to-display-an-Integration-in-documentation-integrations-page-%3F)
 
 Improve your documentation page:
 
