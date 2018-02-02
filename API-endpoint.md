@@ -24,7 +24,7 @@ This is my API description
 
   Note: The `order` parameter defines where your API entry is displayed in the main API navigation bar 
 
-5. Create your `ENDPOINT.md` file that describes your endpoint:
+5. Create your `<ENDPOINT>.md` file that describes your endpoint:
 ```
 ---
 title: MY API ENDPOINT
