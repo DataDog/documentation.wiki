@@ -49,7 +49,7 @@ This is my endpoint description
 6. Create your code blocks file in the `code_snippets` folder. There are two types of files:
   - Request code blocks:
     
-    * `api-ENDPOINT.py`, 
+    * `api-ENDPOINT.py`
     * `api-ENDPOINT.rb`
     * `api-ENDPOINT.sh`
 
