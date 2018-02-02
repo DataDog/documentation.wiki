@@ -47,8 +47,17 @@ This is my endpoint description
   Note: Increment your order parameter to control the position of your endpoint in your API sub-navigation menu.
 
 6. Create your code blocks file in the `code_snippets` folder. There are two types of files:
-  - Request code blocks:`api-ENDPOINT.py`, `api-ENDPOINT.rb`, and `api-ENDPOINT.sh`
-  - Result code blocks: `result.api-ENDPOINT.py`, `result.api-ENDPOINT.rb`, and `result.api-ENDPOINT.sh`
+  - Request code blocks:
+    
+    * `api-ENDPOINT.py`, 
+    * `api-ENDPOINT.rb`
+    * `api-ENDPOINT.sh`
+
+  - Result code blocks: 
+
+    * `result.api-ENDPOINT.py`
+    * `result.api-ENDPOINT.rb`
+    * `result.api-ENDPOINT.sh`
   
   You need to have a code blocs for all languages currently supported, aka : Python, Ruby, and Curl
 
