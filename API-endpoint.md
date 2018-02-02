@@ -17,9 +17,9 @@ type: apicontent
 order: XX
 ---
 
-## TITLE OF YOUR API
+## TITLE OF YOUR API ENDPOINT
 
-This is my api description
+This is my api endpoint description
 ```
 
   Note: The `order` parameter defines where your API entry is displayed in the main API navigation bar 
