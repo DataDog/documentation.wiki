@@ -2,7 +2,7 @@ Here are the following steps to document a new API endpoint:
 
 1. Create a new folder in `content/api` with your **API** name
 2. Create a `code_snippets` folder inside the previously created api sub-folder to store all your code examples
-3. Create a `_index.md` file that contains just the following parameter:
+3. Create a `_index.md` file at the root of your `API_NAME` folder that contains just the following parameter:
   ```
   ---
   title: TITLE OF YOUR API
