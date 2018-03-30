@@ -4,19 +4,32 @@
 
 ## Workflows
 
-### Creating a new file
+### Creating a new file (source lang)
 
 1. Contributor creates a branch/fork and commits a new markdown file `new.md` does a PR it gets approved and merged into master and deployed.
 2. During that deployment there is no translated markdown file yet so a [placeholder](https://github.com/DataDog/documentation/wiki/Translations-Overview#what-is-a-placeholder) will be generated. 
 3. Sometime later the nightly task will run, pickup this new file and push it to transifex 
-4. Translators as transifex will get a notification of new files at which point they can login and translate.
+4. Translators at transifex will get a notification of new files at which point they can login and translate.
 5. When they complete the translation 100% then the next nightly task that runs will pick it up and 
    * Create a branch from master
    * Commit translated files
    * Create a PR to master from this new branch
    * Add reviewers from baklava
 
-### Deleting an existing file
+### Updating existing files (source lang)
+
+1. Contributor creates a branch/fork and decides to update a `existing.md`. They do a PR it gets approved and merged into master and deployed.
+2. During deployment if the file had a completed translation it stays as it is. If there was no translation yet then a placeholder will be created from the updated english.
+3. Sometime later the nightly task will run, this will push the new file changes to transifex.
+4. Translators at transifex will get a notification of updated files at which point they can login and translate.
+5. When they complete the translation 100% then the next nightly task that runs will pick it up and 
+   * Create a branch from master
+   * Commit translated files
+   * Create a PR to master from this new branch
+   * Add reviewers from baklava
+
+
+### Deleting an existing file (source lang)
 
 1. Contributor creates a branch/fork and decides to remove a `file.md` as it is not in use. They do a PR it gets approved and merged into master and deployed.
 2. During deployment if the file had a completed translation file a placeholder will **NOT** get created and if it didn't then a placeholder will still **NOT** be generated as there will be no english version to create it from. 
