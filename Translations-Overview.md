@@ -58,3 +58,7 @@ In the root of the repo is a `translate.yaml` configuration file. Inside this un
 ```
 
 For example here we are saying any markdown files in content/ and its child directories. Then we specify the output to be the same filename as the incoming filename but with a lang extension in between. Lang specific files like `something.fr.md` will be ignored automatically or the explicit ignores in the config can handle this.
+
+### How can alter language files?
+
+You can change for example `something.fr.md` files but they will get overridden next time we merge in translations. For now they need to be also entered into transifex like a translator would so that they will come through the pipeline and changes won't be lost. We are looking at a Phase 2 to automate this next.
