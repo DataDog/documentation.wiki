@@ -7,7 +7,7 @@
 ### Creating a new file
 
 1. Contributor creates a branch/fork and commits a new markdown file `new.md` does a PR it gets approved and merged into master and deployed.
-2. During that deployment there is no translated markdown file yet so a placeholder will be generated. 
+2. During that deployment there is no translated markdown file yet so a [placeholder](https://github.com/DataDog/documentation/wiki/Translations-Overview#what-is-a-placeholder) will be generated. 
 3. Sometime later the nightly task will run, pickup this new file and push it to transifex 
 4. Translators as transifex will get a notification of new files at which point they can login and translate.
 5. When they complete the translation 100% then the next nightly task that runs will pick it up and 
