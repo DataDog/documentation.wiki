@@ -47,3 +47,14 @@ There are a couple of things that prevent this
 
 1. Having the translation pipeline run as a nightly task. If we had it happen on every change to master when the translated files made their way to master it would trigger translations on those again and we would get into a loop or we would need to have to have filtering logic which can be troublesome when dealing with integrations that are coming from external repos.
 2. We keep source content and translated content in separate files. Its quite easy to have multiple languages in a single data file for example but that again can cause the file that comes in translated to be sent back out for translations as its shared in that way. So instead we have a file for each whether its a data file or markdown file.
+
+### How do we determine what files to send to be translated
+
+In the root of the repo is a `translate.yaml` configuration file. Inside this under sources we specify globs of files we want to send we also specify a glob destination file name.
+
+```
+- src: "content/**/*.md"
+  dst: "*.{lang}.md"
+```
+
+For example here we are saying any markdown files in content/ and its child directories. Then we specify the output to be the same filename as the incoming filename but with a lang extension in between. Lang specific files like `something.fr.md` will be ignored automatically or the explicit ignores in the config can handle this.
