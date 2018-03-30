@@ -35,6 +35,15 @@
 2. During deployment if the file had a completed translation file a placeholder will **NOT** get created and if it didn't then a placeholder will still **NOT** be generated as there will be no english version to create it from. 
 3. Sometime later the nightly task will run and delete the file from transifex along with its translations if any.
 
-## What is a placeholder?
+## Other Notes
+
+### What is a placeholder?
 
 A placeholder is the english content duplicated but with a disclaimer at the top indicating that this page isn't translated yet. This avoids hugo build errors or 404's when navigating the translated site.
+
+### How do we avoid getting in a loop of translating something that came through translation pipeline?
+
+There are a couple of things that prevent this
+
+1. Having the translation pipeline run as a nightly task. If we had it happen on every change to master when the translated files made their way to master it would trigger translations on those again and we would get into a loop or we would need to have to have filtering logic which can be troublesome when dealing with integrations that are coming from external repos.
+2. We keep source content and translated content in separate files. Its quite easy to have multiple languages in a single data file for example but that again can cause the file that comes in translated to be sent back out for translations as its shared in that way. So instead we have a file for each whether its a data file or markdown file.
