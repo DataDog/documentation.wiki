@@ -62,3 +62,7 @@ For example here we are saying any markdown files in content/ and its child dire
 ### How can we alter language files?
 
 You can change for example `something.fr.md` files but they will get overridden next time we merge in translations. For now they need to be also entered into transifex like a translator would so that they will come through the pipeline and changes won't be lost. We are looking at a Phase 2 to automate this next.
+
+### What if a PR to master is rejected, what happens to the translations?
+
+Because the nightly task only runs against master only changes to master will trigger translations. So a rejected PR won't get merged into master and so no changes will be sent off for translation.
