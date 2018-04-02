@@ -66,3 +66,7 @@ You can change for example `something.fr.md` files but they will get overridden 
 ### What if a PR to master is rejected, what happens to the translations?
 
 Because the nightly task only runs against master only changes to master will trigger translations. So a rejected PR won't get merged into master and so no changes will be sent off for translation.
+
+### What if a Translation PR is rejected?
+
+If a translation pull request would for example break the site if you were to merge it you can easily reject it and you will not loose files. The next time the nightly task runs the same files will still come through. The same issue may come through too so it's advised you try fix the issues before then or to alter the PR to fix it.
