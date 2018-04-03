@@ -4,6 +4,7 @@ Overview:
 
 * [Documentation page parameters](https://github.com/DataDog/documentation/wiki/Documentation-page-parameters)
 * [Github personal token](https://github.com/DataDog/documentation/wiki/Github-personal-token)
+* [Translation overview](https://github.com/DataDog/documentation/wiki/Translations-Overview)
 
 Learn how to: 
 
