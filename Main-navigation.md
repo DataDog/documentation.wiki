@@ -1,6 +1,6 @@
 To edit layout and text displayed on the left main navigation you need to edit the [`config.yaml` file](https://github.com/DataDog/documentation/blob/master/config.yaml) at the repo root.
 
-To create a new entry add the following block:
+Create a new entry add the following block:
 
 ```
 - identifier: customnav_mysectionnav_my_file_name
