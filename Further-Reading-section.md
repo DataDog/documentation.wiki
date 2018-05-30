@@ -4,6 +4,8 @@ First, edit your page parameters:
 
 ```
 ---
+title: My doc page title
+type: documentation
 further_reading:
 - link: "/link/to/point/to"
   tag: "MY_TAG"
