@@ -28,9 +28,8 @@ In order to display an integration in `/integrations` you need to :
 
 To display the metric table in the `### Metrics` sub-section you need to have the following sentences in your `Readme.md` file:
 
-* `See metadata.csv for a list of metrics provided by this integrations.`
+* `See metadata.csv for a list of metrics provided by this integration.`
 * `See metadata.csv for a list of metrics provided by this check.`
-
 
 On build, this sentence is removed and replaced by the following partial groups:
 
