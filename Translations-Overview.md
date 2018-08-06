@@ -35,6 +35,12 @@
 2. During deployment if the file had a completed translation file a placeholder will **NOT** get created and if it didn't then a placeholder will still **NOT** be generated as there will be no english version to create it from. 
 3. Sometime later the nightly task will run and delete the file from transifex along with its translations if any.
 
+## Run the translation pipeline
+
+*Datadog Employees only*
+
+To run the Translation Pipeline go in the [Gitlab documentation Pipeline Schedule page](https://gitlab.ddbuild.io/DataDog/documentation/pipeline_schedules) and **Play** the `Nightly Build`
+
 ## Other Notes
 
 ### What is a placeholder?
