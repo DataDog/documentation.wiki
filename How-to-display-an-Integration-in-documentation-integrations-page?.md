@@ -6,6 +6,14 @@ Most of the Datadog integrations are automatically pulled from:
 * [Integrations-extras](https://github.com/DataDog/integrations-extras)
 * Datadog internal repo
 
+To know in which repository the integration is stored, scroll down to the bottom of the integration page to find a direct link to the source file: 
+
+![integration footer](https://cl.ly/1I3O3x0m262H)
+
+If you don't see this it means that the integration is stored in the Datadog internal repo.
+
+## Files used for building an integration
+
 For each integration, we use the following files to generate the documentation page:
 
 * `Readme.md`
@@ -18,7 +26,7 @@ The `Readme.md` is used to generate the main content, `metadata.csv` is used to 
 
 In order to display an integration in `/integrations` you need to : 
 
-1. Push your integrations in one of the source repositories: integrations-core or integrations-extras [by following the new integrations creation rules](https://docs.datadoghq.com/developers/integrations/integration_sdk/).
+1. Push your integrations in one of the source repositories: integrations-core or integrations-extras [by following the new integrations creation rules](https://docs.datadoghq.com/developers/integrations/).
 
 2. Add you integrations logo in `documentation` repository in the `/src/images/integrations_logos`
 
