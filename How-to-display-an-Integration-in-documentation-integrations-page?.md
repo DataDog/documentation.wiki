@@ -8,7 +8,7 @@ Most of the Datadog integrations are automatically pulled from:
 
 To know in which repository the integration is stored, scroll down to the bottom of the integration page to find a direct link to the source file: 
 
-![integration footer](https://cl.ly/1I3O3x0m262H)
+![integration footer](http://dha4w82d62smt.cloudfront.net/items/0D1m0M3d100t083u1l3v/Image%202018-08-09%20at%204.10.59%20PM.png)
 
 If you don't see this it means that the integration is stored in the Datadog internal repo.
 
