@@ -1,5 +1,7 @@
 Tabs widget allows you to display on the same doc level different tabs. 
 
+![tabs demo](https://dha4w82d62smt.cloudfront.net/items/3h1K2D1c273b3o0f0I0Z/Screen%20Recording%202018-08-27%20at%2006.34%20PM.gif)
+
 To use the Tabs widget use the following `tabs` partial:
 
 ```
