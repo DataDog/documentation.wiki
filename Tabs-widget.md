@@ -38,7 +38,7 @@ Tabs support:
 * Links 
 * Code blocks
 
-**Note**: If reference links are set-up inside your tab, then the reference should be in the same tab and not at the bottom of the page, e.g:
+**Note**: If reference links are set-up inside your tab, then their references should be in the same tab and not at the bottom of the page, e.g:
 
 ```
 {{< tabs >}}
