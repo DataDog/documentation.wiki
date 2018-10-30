@@ -6,9 +6,9 @@ Most of the Datadog integrations are automatically pulled from:
 * [Integrations-extras](https://github.com/DataDog/integrations-extras)
 * Datadog internal repo
 
-To know in which repository the integration is stored, scroll down to the bottom of the integration page to find a direct link to the source file: 
+**Note**: Integrations are pulled only from the `Master` branch.
 
-![integration footer](http://dha4w82d62smt.cloudfront.net/items/0D1m0M3d100t083u1l3v/Image%202018-08-09%20at%204.10.59%20PM.png)
+To know in which repository the integration is stored, scroll down to the bottom of the integration page to find a direct link to the source file: 
 
 If you don't see this it means that the integration is stored in the Datadog internal repo.
 
