@@ -34,16 +34,26 @@ With the following variables:
 |Variable | Description |
 | ----    | ---- |
 | `<ORG_NAME>` | Github organisation name to pull content from. |
-| `<REPOSITORY_NAME>` | Github repository name from <ORG_NAME> to pull content from. |
-| `<BRANCH_NAME>`| Github branch name from <REPOSITORY_NAME> to pull content from. |
+| `<REPOSITORY_NAME>` | Github repository name from `<ORG_NAME>` to pull content from. |
+| `<BRANCH_NAME>`| Github branch name from `<REPOSITORY_NAME>` to pull content from. |
 | `<GLOBS>` | Globs of files to pull from the `<ORG_NAME>/<REPOSITORY_NAME>/<BRANCH_NAME>` tree. |
 | `<ACTION_NAME>` | Action to apply to the files pulled, refer to the [Actions](#actions) section to see the list of implemented actions. |
-| `<OPTIONS>`| Depending of the <ACTION_NAME>, list of optional parameter. |
+| `<OPTIONS>`| Depending of the `<ACTION_NAME>`, list of optional parameter. |
 
 ## Actions
 
 ### `integrations`
+
+This creates an integration documentation page in https://docs.datadoghq.com/integrations/. 
+In order to work <GLOBS> should include path to:
+
+* `metadata.csv` file
+* `manifest.json` file
+* `README.md` file
+
 ### `source`
+
 ### `pull-and-push-files`
+
 ### `pull-and-push-folder`
 
