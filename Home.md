@@ -19,4 +19,3 @@ Improve your documentation page:
 * [Create an enhanced link list](https://github.com/DataDog/documentation/wiki/Enhanced-link-list)
 * [Use tabs widget](https://github.com/DataDog/documentation/wiki/Tabs-widget)
 
-.
