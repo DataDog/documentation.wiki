@@ -8,3 +8,4 @@ List of available parameters for documentation pages:
 * `is_public` - [*Optional* - default:**false**]: Boolean, if set to **true** the current page isn't indexed by bots or by the documentation search
 * `is_beta` - [*Optional* - default:**false**]: Boolean, if set to **true** the current page isn't included in the documentation website
 * `further_reading` - [*Optional*]: [Create a further reading section with the proper partial](https://github.com/DataDog/documentation/wiki/Further-Reading-section)
+
