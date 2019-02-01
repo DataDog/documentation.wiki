@@ -8,7 +8,7 @@ The Datadog documentation contents live in many Github repository:
 
 The idea behind it is to store content where it's created, and to display it where it's consumed. 
 
-On every documentation build (triggered by a Branch being merged to `master`) the script `update_pre_build()` is called. It pulls all content, transforms it, and puts it where it belong in the main documentation website.
+On every documentation build (triggered by a Branch being merged to `master`) the script `update_pre_build()` is called. It pulls all content, transforms it, and puts it where it belongs in the main documentation website.
 
 Since [#3749](https://github.com/DataDog/documentation/pull/3749) the build strategy is defined in the file [pull_config.yaml](https://github.com/DataDog/documentation/blob/master/local/etc/pull_config.yaml) which has the following layout:
 
