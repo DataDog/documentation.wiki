@@ -1,17 +1,15 @@
-To edit layout and text displayed on the left main navigation you need to edit the [`config.yaml` file](https://github.com/DataDog/documentation/blob/master/config.yaml) at the repo root.
+To edit layout and text displayed on the left main navigation you need to edit the [mainnav.yaml file](https://github.com/DataDog/documentation/blob/master/data/partials/mainnav.yaml) which is located in the `data/partials` directory.
 
-Create a new entry add the following block:
+To create a new entry add the following block:
 
 ```
-- identifier: customnav_mysectionnav_my_file_name
-  name: "My file name"
+- name: "My file name"
   url: "/path/to/my/file"
-  weight: 10
-  parent: customnav_myparentsectionnav_my_parent_file_name
+  children:
+    - name: "My subfile name"
+      url: "/path/to/my/file/subfile"
 ```
 
-* `identifier`: A unique ID assigned to your navigation entry
 * `name`: Text displayed for your navigation entry
 * `url`: Url pointed by your navigation entry
-* `weight`: Sort all your entry for a given parent identifier, entries are sort in weight ascending order
-* `parent`: Create a sub-navigation under a given identifier
+* `children`: if this navigation item has child entries add them here in the same format
