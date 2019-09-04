@@ -1,6 +1,6 @@
-## Image / Gifs
+To import an image or a video within a documentation page, store your image/video in the [`/static/images/`](https://github.com/DataDog/documentation/tree/master/static/images) folder with a file path corresponding to your documentation page file path. Then use the following partial code within your content:
 
-To import an image on the doc page, store your image in the [`/static/images/`](https://github.com/DataDog/documentation/tree/master/static/images) folder with a file path corresponding to your documentation page file path. Then use the following partial code within your content:
+## Image / Gifs
 
 ```
 {{< img src="path/to/your/image" alt="Your image description" responsive="true">}}
