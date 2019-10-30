@@ -6,6 +6,8 @@ or you can use the dedicated code-block partial to benefit from line wrapping or
 ```
 {{< code-block lang="<LANG>" filename="<FILENAME>" disable_copy="false" wrap="false">}}
 
+Some incredible code
+
 {{< /code-block >}}
 ```
 
