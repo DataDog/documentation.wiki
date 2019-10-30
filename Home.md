@@ -16,6 +16,7 @@ Learn how to:
 Improve your documentation page:
 
 * [Import an image or a mp4 video within a doc page](https://github.com/DataDog/documentation/wiki/Import-an-Image-or-a-mp4-video)
+* [Create a custom code blocks](https://github.com/DataDog/documentation/wiki/Code-blocks)
 * [Create a "Further Reading" section](https://github.com/DataDog/documentation/wiki/Further-Reading-section)
 * [Create an enhanced link list](https://github.com/DataDog/documentation/wiki/Enhanced-link-list)
 * [Use tabs widget](https://github.com/DataDog/documentation/wiki/Tabs-widget)
