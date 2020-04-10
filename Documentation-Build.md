@@ -5,6 +5,7 @@ The Datadog documentation contents live in many Github repository:
 * [Integrations-core](https://github.com/DataDog/integrations-core)
 * [Integrations-extras](https://github.com/DataDog/integrations-extras)
 * Internal Datadog repository
+* Many others.. 
 
 The idea behind it is to store content where it's created, and to display it where it's consumed. 
 
