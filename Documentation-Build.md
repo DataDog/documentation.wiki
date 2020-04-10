@@ -2,6 +2,7 @@
 
 The Datadog documentation contents live in many Github repository:
 
+* [jenkinsci/datadog-plugin](https://github.com/jenkinsci/datadog-plugin/)
 * [DataDog/integrations-core](https://github.com/DataDog/integrations-core)
 * [DataDog/integrations-extras](https://github.com/DataDog/integrations-extras)
 * [DataDog/chef-datadog](https://github.com/DataDog/chef-datadog/)
