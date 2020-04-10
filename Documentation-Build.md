@@ -2,9 +2,11 @@
 
 The Datadog documentation contents live in many Github repository:
 
-* [Integrations-core](https://github.com/DataDog/integrations-core)
-* [Integrations-extras](https://github.com/DataDog/integrations-extras)
-* Internal Datadog repository
+* [DataDog/integrations-core](https://github.com/DataDog/integrations-core)
+* [DataDog/integrations-extras](https://github.com/DataDog/integrations-extras)
+* [DataDog/chef-datadog](https://github.com/DataDog/chef-datadog/)
+* [DataDog/dd-sdk-android](https://github.com/DataDog/dd-sdk-android)
+* Some Internal Datadog repository
 * Many others.. 
 
 The idea behind it is to store content where it's created, and to display it where it's consumed. 
