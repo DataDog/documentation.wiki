@@ -1,3 +1,7 @@
+---
+title: toto
+---
+
 List of available parameters for documentation pages:
 
 * `title` - [*Required*]: Title of your documentation page
