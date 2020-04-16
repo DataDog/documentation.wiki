@@ -1,5 +1,6 @@
 ---
 title: toto
+kind: tata
 ---
 
 List of available parameters for documentation pages:
