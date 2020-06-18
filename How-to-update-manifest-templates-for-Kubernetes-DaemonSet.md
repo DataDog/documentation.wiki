@@ -48,5 +48,6 @@ Let's update the vanilla Agent manifest to enable NPM.
   ```
 4. Run `./generate.sh`
 5. Your `datadog-agent-vanilla.yaml` should update! Commit and push.
+6. Except don't actually do this, because the vanilla manifest should remain vanilla.
 
 Thanks for coming with me on this journey, and thanks to Lénaïc Huard for this functionality.
