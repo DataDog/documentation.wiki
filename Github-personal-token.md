@@ -23,9 +23,3 @@ export github_personal_token=[paste access token here]
 ```
 
 You should then run `source ~/.bash_profile` to reload the settings.
-
-Update your Makefile.config to:
-
-```
-FETCH_INTEGRATIONS := true
-```
