@@ -16,6 +16,10 @@ Available parameters are:
 * `width`- [*Optional*]: Override the width of your image, can be an absolute or relative value.
 * `height`- [*Optional*]: Override the height of your image, can be an absolute or relative value.
 
+### Replacing a cached image
+
+If your new image needs to have the same path/filename as a cached one, you'll need to purge it from the cache. Go into the [tools section of the Imgix dashboard][https://dashboard.imgix.com/tools] and go to "Purge Single Image". Put in the non-Imgix URL of the image—for example, `https://datadog-docs-staging.imgix.net/cswatt/security/images/security_monitoring/explorer/share_signal.png`
+
 
 
 ## Video
