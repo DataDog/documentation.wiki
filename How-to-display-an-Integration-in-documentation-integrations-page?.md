@@ -28,7 +28,7 @@ In order to display an integration in `/integrations` you need to :
 
 1. Push your integrations in one of the source repositories: integrations-core or integrations-extras [by following the new integrations creation rules](https://docs.datadoghq.com/developers/integrations/).
 
-2. Add you integrations logo in `documentation` repository in the `/static/images/integrations_logos/`
+2. ~~Add you integrations logo in `documentation` repository in the `/static/images/integrations_logos/`~~ You no longer have to place a logo in the repository. Instead the logo will be sourced automaticall from druids by matching the `integration_id` used in the manifest.json to the name used in druids. 
 
 **NOTE** If you want to see the integrations from integrations-core/extras on your local development environment, you will need to make sure you have a `Makefile.config` setup and that `FETCH_INTEGRATIONS` is set to **true** and that you have a `GITHUB_TOKEN` populated ([Learn how to create your Github personal token](https://github.com/DataDog/documentation/wiki/Github-personal-token)).
  
