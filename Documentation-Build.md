@@ -57,7 +57,7 @@ To work, `<GLOBS>` should include paths to:
 
 ### `source`
 
-This is only for displaying the list of `source` attribute values available for the Dadadog API and shouldn't be used elsewhere.
+This is only for displaying the list of `source` attribute values available for the Datadog API and shouldn't be used elsewhere.
 
 ### `pull-and-push-files`
 
