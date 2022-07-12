@@ -6,7 +6,7 @@ To import an image or a video within a documentation page, store your image/vide
 {{< img src="path/to/your/image" alt="Your image description" >}}
 ```
 
-**Note**: only `.jpg`, `.png`, and `.gif` format are supported for images. But rather than using a `.gif` you should use a `.mp4`.
+**Note**: Use `.png` format for images. Use `.mp4` format for videos.
  
 Available parameters are: 
 
