@@ -56,7 +56,7 @@ There are a couple of things that prevent this
 
 ### How do we determine what files to send to be translated
 
-In the root of the repo is a `translate.yaml` configuration file. Inside this under sources we specify globs of files we want to send we also specify a glob destination file name.
+In the root of the repo is a `translate.yaml` configuration file. Inside this, under `sources`, we specify globs of files we want to send we also specify a glob destination file name.
 
 ```
 - src: "content/**/*.md"
