@@ -7,6 +7,7 @@ The Datadog documentation contents live in many Github repository:
 * [DataDog/integrations-extras](https://github.com/DataDog/integrations-extras)
 * [DataDog/chef-datadog](https://github.com/DataDog/chef-datadog/)
 * [DataDog/dd-sdk-android](https://github.com/DataDog/dd-sdk-android)
+* [DataDog/web-ui](https://github.com/DataDog/documentation/pull/17430)
 * Some Internal Datadog repository
 * Many others.. 
 
