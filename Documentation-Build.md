@@ -1,6 +1,6 @@
 ## Overview
 
-> **Note**: The documentation build is only available to Datadog employees
+> **Note**: The documentation build is only available to Datadog employees.
 
 The Datadog documentation contents live in many Github repository:
 
