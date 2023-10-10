@@ -1,5 +1,8 @@
 ## Overview
 
+> [!NOTE]  
+> The documentation build is only available to Datadog employees
+
 The Datadog documentation contents live in many Github repository:
 
 * [jenkinsci/datadog-plugin](https://github.com/jenkinsci/datadog-plugin/)
