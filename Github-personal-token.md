@@ -16,7 +16,7 @@ The following permissions are required for your github token that you generate
    * [ ] write:repo_hook
    * [x] read:repo_hook
 
-After you've generated a token, add the following line to the `.bash_profile` in your home directory:
+After you've generated a token, add the following line to the `.bash_profile` (for BASH) or `.zshrc` (for ZSH) file in your home directory:
 
 ```
 export github_personal_token="paste access token here"
