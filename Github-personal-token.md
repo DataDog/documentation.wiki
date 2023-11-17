@@ -22,4 +22,4 @@ After you've generated a token, add the following line to the `.bash_profile` (f
 export github_personal_token="paste access token here"
 ```
 
-You should then run `source ~/.bash_profile` to reload the settings.
+You should then run `source ~/.bash_profile` or `source ~/.zshrc` to reload the settings.
