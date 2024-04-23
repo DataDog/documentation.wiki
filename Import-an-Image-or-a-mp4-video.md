@@ -11,10 +11,12 @@ To import an image or a video within a documentation page, store your image/vide
 Available parameters are: 
 
 * `src` - [*Required*]: Path to your image in the `static/images` of the documentation repo. The image path should match your current file path in `content/en/` folder
-* `alt` - [*Required*]: A short description of your image
+* `alt` - [*Required*]: A short description of your image that is read aloud to someone using assistive technology, but is hidden from a sighted user.
 * `href` - [*Optional*]: Set an href link for the image.
 * `width`- [*Optional*]: Override the width of your image, can be an absolute or relative value.
 * `height`- [*Optional*]: Override the height of your image, can be an absolute or relative value.
+* `caption`- [*Optional*]: An image caption is text that displays on the screen. 
+
 
 ### Replacing a cached image
 
